@@ -1,0 +1,112 @@
+[
+{
+    "model": "service.vehicle",
+    "pk": 1,
+    "fields": {
+        "owner_name": "Arun",
+        "vehicle_number": "TN45AB1234",
+        "vehicle_model": "Swift",
+        "service_type": "Oil Change",
+        "service_cost": 1498
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 2,
+    "fields": {
+        "owner_name": "Priya",
+        "vehicle_number": "TN22CD2345",
+        "vehicle_model": "i20",
+        "service_type": "General Service",
+        "service_cost": 2500
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 3,
+    "fields": {
+        "owner_name": "Kavin",
+        "vehicle_number": "TN10EF3456",
+        "vehicle_model": "Nexon",
+        "service_type": "Brake Service",
+        "service_cost": 1800
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 4,
+    "fields": {
+        "owner_name": "Meena",
+        "vehicle_number": "TN09GH4567",
+        "vehicle_model": "Baleno",
+        "service_type": "Wheel Alignment",
+        "service_cost": 900
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 5,
+    "fields": {
+        "owner_name": "Rahul",
+        "vehicle_number": "TN07JK5678",
+        "vehicle_model": "Creta",
+        "service_type": "AC Service",
+        "service_cost": 2200
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 6,
+    "fields": {
+        "owner_name": "Divya",
+        "vehicle_number": "TN38LM6789",
+        "vehicle_model": "City",
+        "service_type": "Battery Service",
+        "service_cost": 4500
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 7,
+    "fields": {
+        "owner_name": "Vijay",
+        "vehicle_number": "TN11NP7890",
+        "vehicle_model": "Punch",
+        "service_type": "Water Wash",
+        "service_cost": 500
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 8,
+    "fields": {
+        "owner_name": "Nisha",
+        "vehicle_number": "TN20QR8901",
+        "vehicle_model": "Venue",
+        "service_type": "Tyre Replacement",
+        "service_cost": 3500
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 9,
+    "fields": {
+        "owner_name": "Sanjay",
+        "vehicle_number": "TN48ST9012",
+        "vehicle_model": "Innova",
+        "service_type": "Engine Service",
+        "service_cost": 3999
+    }
+},
+{
+    "model": "service.vehicle",
+    "pk": 10,
+    "fields": {
+        "owner_name": "Anu",
+        "vehicle_number": "TN19UV1023",
+        "vehicle_model": "Alto",
+        "service_type": "General Service",
+        "service_cost": 2000
+    }
+}
+]
